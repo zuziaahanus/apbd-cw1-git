@@ -7,3 +7,4 @@ Console.WriteLine(Greeting.GetMessage());
 Console.WriteLine($"Suma: {StatisticsHelper.CalculateSum(numbers)}");
 Console.WriteLine($"Średnia: {StatisticsHelper.CalculateAverage(numbers)}");
 Console.WriteLine($"Liczba elementów: {numbers.Length}");
+Console.WriteLine($"Maksimum: {StatisticsHelper.CalculateMax(numbers)}");
